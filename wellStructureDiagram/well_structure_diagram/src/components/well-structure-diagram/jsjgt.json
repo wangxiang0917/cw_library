@@ -1,0 +1,55 @@
+{
+  "JSINFO": {
+    "data": {
+      "head": [0, 0, 0],
+      "kop": [0, 2005, 2005],
+      "targetA": [465.29, 3340, 3425.79],
+      "targetB": [0, 0, 0],
+      "tail": [477.15, 3545.84, 3632]
+    },
+    "jx": "11"
+  },
+  "JSDATAS":[
+    {
+        "jhdm": "SL2018122902",
+        "type": "drill",
+        "id": "KC01",
+        "name": "一开",
+        "sizes": 315.2,
+        "top": 0,
+        "bottom": 603.5,
+        "size": 311.2
+    },
+    {
+        "jhdm": "SL2018122902",
+        "type": "drill",
+        "id": "KC01",
+        "name": "二开",
+        "sizes": 215.9,
+        "top": 603.5,
+        "bottom": 3632,
+        "size": 215.9
+    },
+    {
+        "jhdm": "SL2018122902",
+        "name": "",
+        "type": "casing",
+        "id": "TG02",
+        "top": 7.83,
+        "sizes": 139.7,
+        "bottom": 3623.11,
+        "size": 139.7
+    },
+    {
+        "jhdm": "SL2018122902",
+        "name": "",
+        "type": "casing",
+        "id": "TG02",
+        "top": 8.08,
+        "sizes": 244.5,
+        "bottom": 602.92,
+        "size": 244.5
+    }
+]
+
+}

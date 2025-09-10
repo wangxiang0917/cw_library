@@ -1,0 +1,453 @@
+{
+  "name": "wgx_relation_graph",
+  "title": "关系图依赖库",
+  "description": "关系图依赖库",
+  "specVersion": "1.0.0",
+  "type": "module",
+  "subType": "extension",
+  "version": "1.1.1",
+  "frontends": [
+    {
+      "concept": "FrontendLibrary",
+      "name": "pc",
+      "type": "pc",
+      "frameworkKind": "vue2",
+      "viewComponents": [
+        {
+          "concept": "ViewComponentDeclaration",
+          "group": "",
+          "name": "RelationGraph",
+          "kebabName": "relation-graph",
+          "title": "关系图",
+          "description": "关系图",
+          "icon": "",
+          "tsTypeParams": "",
+          "props": [
+            {
+              "concept": "PropDeclaration",
+              "group": "数据属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "InputSetter"
+              },
+              "name": "rootId",
+              "title": "根节点",
+              "tsType": "nasl.core.String",
+              "description": "根节点ID"
+            },
+            {
+              "concept": "PropDeclaration",
+              "group": "数据属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "InputSetter"
+              },
+              "name": "nodes",
+              "title": "节点数据",
+              "tsType": "nasl.collection.List<any> | nasl.collection.List<{\n  id: nasl.core.String;\n  text: nasl.core.String;\n  color: nasl.core.String;\n  fontColor: nasl.core.String;\n  borderWidth: nasl.core.Integer;\n  borderColor: nasl.core.String;\n  nodeShape: nasl.core.Integer;\n  width: nasl.core.Integer;\n  height: nasl.core.Integer;\n  opacity: nasl.core.Decimal;\n  isHide: nasl.core.Boolean;\n  disableDrag: nasl.core.Boolean;\n  disableDefaultClickEffect: nasl.core.Boolean;\n}>",
+              "docDescription": "节点数组，每个节点包含id、文本、背景颜色、字体颜色、边框宽度、边框颜色、形状、宽度和高度等信息。"
+            },
+            {
+              "concept": "PropDeclaration",
+              "group": "数据属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "InputSetter"
+              },
+              "name": "lines",
+              "title": "关系线数据",
+              "tsType": "nasl.collection.List<any> | nasl.collection.List<{\n  from: nasl.core.String;\n  to: nasl.core.String;\n  text: nasl.core.String;\n  color: nasl.core.String;\n  lineWidth: nasl.core.Integer;\n  isHide: nasl.core.Boolean;\n  lineShape: nasl.core.Integer;\n  fontColor: nasl.core.String;\n  opacity: nasl.core.Decimal;\n  isHideArrow: nasl.core.Boolean;\n  useTextPath: nasl.core.Boolean;\n}>",
+              "docDescription": "关系线数组，每条线包含起始节点、结束节点、文本、颜色、线宽、形状等信息。"
+            },
+            {
+              "concept": "PropDeclaration",
+              "group": "主要属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "EnumSelectSetter",
+                "options": [
+                  {
+                    "title": "边界",
+                    "value": "border"
+                  },
+                  {
+                    "title": "上下左右",
+                    "value": "ltrb"
+                  },
+                  {
+                    "title": "上下",
+                    "value": "tb"
+                  },
+                  {
+                    "title": "左右",
+                    "value": "lr"
+                  }
+                ]
+              },
+              "name": "defaultJunctionPoint",
+              "title": "默认连接点位置",
+              "tsType": "'border' | 'ltrb' | 'tb' | 'lr'",
+              "defaultValue": {
+                "concept": "DefaultValue",
+                "expression": {
+                  "concept": "StringLiteral",
+                  "value": "border"
+                },
+                "playground": []
+              },
+              "description": "设置默认的连接点位置"
+            },
+            {
+              "concept": "PropDeclaration",
+              "group": "主要属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "EnumSelectSetter",
+                "options": [
+                  {
+                    "title": "树状布局",
+                    "value": "tree"
+                  },
+                  {
+                    "title": "中心布局",
+                    "value": "center"
+                  },
+                  {
+                    "title": "自动布局",
+                    "value": "force"
+                  }
+                ]
+              },
+              "name": "layout",
+              "title": "布局方式",
+              "tsType": "'tree' | 'center' | 'force'",
+              "defaultValue": {
+                "concept": "DefaultValue",
+                "expression": {
+                  "concept": "StringLiteral",
+                  "value": "center"
+                },
+                "playground": []
+              },
+              "description": "布局方式"
+            },
+            {
+              "concept": "PropDeclaration",
+              "group": "主要属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "EnumSelectSetter",
+                "options": [
+                  {
+                    "title": "从左到右",
+                    "value": "left"
+                  },
+                  {
+                    "title": "从上到下",
+                    "value": "top"
+                  },
+                  {
+                    "title": "从右到左",
+                    "value": "right"
+                  },
+                  {
+                    "title": "从下到上",
+                    "value": "bottom"
+                  }
+                ]
+              },
+              "name": "layoutFrom",
+              "title": "树状图布局方向",
+              "tsType": "'left' | 'top' | 'right' | 'bottom'",
+              "defaultValue": {
+                "concept": "DefaultValue",
+                "expression": {
+                  "concept": "StringLiteral",
+                  "value": "top"
+                },
+                "playground": []
+              },
+              "description": "树状图布局方向，只有当布局方式为树状图时有效"
+            },
+            {
+              "concept": "PropDeclaration",
+              "group": "样式属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "InputSetter"
+              },
+              "name": "backgroundColor",
+              "title": "背景颜色",
+              "tsType": "nasl.core.String",
+              "defaultValue": {
+                "concept": "DefaultValue",
+                "expression": {
+                  "concept": "StringLiteral",
+                  "value": "#fff"
+                },
+                "playground": []
+              },
+              "description": "设置图表的背景颜色"
+            },
+            {
+              "concept": "PropDeclaration",
+              "group": "样式属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "ImageSetter"
+              },
+              "name": "backgroundImage",
+              "title": "图谱水印url",
+              "tsType": "nasl.core.String",
+              "description": "图谱水印url"
+            },
+            {
+              "concept": "PropDeclaration",
+              "group": "样式属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "SwitchSetter"
+              },
+              "name": "backgroundImageNoRepeat",
+              "title": "不重复显示水印",
+              "tsType": "nasl.core.Boolean",
+              "defaultValue": {
+                "concept": "DefaultValue",
+                "expression": {
+                  "concept": "BooleanLiteral",
+                  "value": "false"
+                },
+                "playground": []
+              },
+              "description": "只在右下角显示水印，不重复显示水印"
+            },
+            {
+              "concept": "PropDeclaration",
+              "group": "交互属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "SwitchSetter"
+              },
+              "name": "allowShowMiniToolBar",
+              "title": "显示工具栏",
+              "tsType": "nasl.core.Boolean",
+              "defaultValue": {
+                "concept": "DefaultValue",
+                "expression": {
+                  "concept": "BooleanLiteral",
+                  "value": "true"
+                },
+                "playground": []
+              },
+              "description": "是否显示工具栏"
+            },
+            {
+              "concept": "PropDeclaration",
+              "group": "交互属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "SwitchSetter"
+              },
+              "name": "allowAutoLayoutIfSupport",
+              "title": "显示自动布局按钮",
+              "tsType": "nasl.core.Boolean",
+              "defaultValue": {
+                "concept": "DefaultValue",
+                "expression": {
+                  "concept": "BooleanLiteral",
+                  "value": "true"
+                },
+                "playground": []
+              },
+              "description": "是否在工具栏中显示【自动布局】按钮"
+            },
+            {
+              "concept": "PropDeclaration",
+              "group": "交互属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "SwitchSetter"
+              },
+              "name": "allowShowZoomMenu",
+              "title": "显示缩放菜单",
+              "tsType": "nasl.core.Boolean",
+              "defaultValue": {
+                "concept": "DefaultValue",
+                "expression": {
+                  "concept": "BooleanLiteral",
+                  "value": "true"
+                },
+                "playground": []
+              },
+              "description": "是否在右侧菜单栏显示放大缩小的按钮"
+            },
+            {
+              "concept": "PropDeclaration",
+              "group": "交互属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "SwitchSetter"
+              },
+              "name": "allowShowRefreshButton",
+              "title": "显示刷新按钮",
+              "tsType": "nasl.core.Boolean",
+              "defaultValue": {
+                "concept": "DefaultValue",
+                "expression": {
+                  "concept": "BooleanLiteral",
+                  "value": "true"
+                },
+                "playground": []
+              },
+              "description": "是否在工具栏中显示【刷新】按钮"
+            },
+            {
+              "concept": "PropDeclaration",
+              "group": "交互属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "SwitchSetter"
+              },
+              "name": "allowShowDownloadButton",
+              "title": "显示下载按钮",
+              "tsType": "nasl.core.Boolean",
+              "defaultValue": {
+                "concept": "DefaultValue",
+                "expression": {
+                  "concept": "BooleanLiteral",
+                  "value": "true"
+                },
+                "playground": []
+              },
+              "description": "是否显示下载按钮"
+            },
+            {
+              "concept": "PropDeclaration",
+              "group": "交互属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "InputSetter"
+              },
+              "name": "downloadImageFileName",
+              "title": "下载文件名",
+              "tsType": "nasl.core.String",
+              "defaultValue": {
+                "concept": "DefaultValue",
+                "expression": {
+                  "concept": "StringLiteral",
+                  "value": "关系图"
+                },
+                "playground": []
+              },
+              "description": "下载图片的文件名"
+            },
+            {
+              "concept": "PropDeclaration",
+              "group": "交互属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "SwitchSetter"
+              },
+              "name": "disableZoom",
+              "title": "禁用缩放",
+              "tsType": "nasl.core.Boolean",
+              "defaultValue": {
+                "concept": "DefaultValue",
+                "expression": {
+                  "concept": "BooleanLiteral",
+                  "value": "false"
+                },
+                "playground": []
+              },
+              "description": "是否禁用缩放"
+            },
+            {
+              "concept": "PropDeclaration",
+              "group": "交互属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "SwitchSetter"
+              },
+              "name": "disableDragNode",
+              "title": "禁用节点拖拽",
+              "tsType": "nasl.core.Boolean",
+              "defaultValue": {
+                "concept": "DefaultValue",
+                "expression": {
+                  "concept": "BooleanLiteral",
+                  "value": "false"
+                },
+                "playground": []
+              },
+              "description": "是否禁用节点拖拽"
+            }
+          ],
+          "readableProps": [],
+          "events": [],
+          "methods": [
+            {
+              "concept": "LogicDeclaration",
+              "description": "重新加载关系图数据",
+              "params": [],
+              "returns": [],
+              "name": "reload",
+              "title": "重新加载"
+            }
+          ],
+          "slots": [],
+          "children": [],
+          "blocks": [
+            {
+              "concept": "ViewBlockWithImage",
+              "title": "基本用法",
+              "description": "",
+              "code": "<template><relation-graph></relation-graph></template>",
+              "screenshot": "",
+              "drawing": ""
+            }
+          ],
+          "themeVariables": [],
+          "type": "pc",
+          "ideusage": {
+            "idetype": "element"
+          }
+        }
+      ],
+      "logics": []
+    }
+  ],
+  "externalDependencyMap": {
+    "npm": [
+      {
+        "name": "vue",
+        "version": "^2.6.0"
+      }
+    ]
+  },
+  "summary": {
+    "name": "wgx_relation_graph",
+    "title": "关系图依赖库",
+    "version": "1.1.1",
+    "description": "关系图依赖库",
+    "frontends": [
+      {
+        "type": "pc",
+        "frameworkKind": "vue2",
+        "viewComponents": [
+          {
+            "name": "RelationGraph",
+            "title": "关系图"
+          }
+        ],
+        "logics": []
+      }
+    ]
+  },
+  "compilerInfoMap": {
+    "js": {
+      "prefix": "extension"
+    },
+    "manifest": "{\"nasl\":[\"nasl.extension.json\",\"nasl.extension.d.ts\"],\"runtime\":[\"dist-theme/index.js\",\"dist-theme/index.css\"],\"theme\":[],\"package\":[\"source.zip\",\"zip.tgz\"],\"i18n\":[],\"ide\":[]}"
+  },
+  "ideVersion": "3.8"
+}

@@ -1,0 +1,14 @@
+Plugin-Version: 1.0.0
+Library-Type: Frontend
+Metadata-File: nasl.extension.json
+Tag: Vue
+packages/extension/game_login@1.0.11/dist-theme/index.css: dist-theme/index.css
+packages/extension/game_login@1.0.11/dist-theme/index.js: dist-theme/index.js
+packages/extension/game_login@1.0.11/dist-theme/index.js.map: dist-theme/index.js.map
+packages/extension/game_login@1.0.11/dist-theme/index.mjs: dist-theme/index.mjs
+packages/extension/game_login@1.0.11/dist-theme/index.mjs.map: dist-theme/index.mjs.map
+packages/extension/game_login@1.0.11/manifest: manifest
+packages/extension/game_login@1.0.11/source.zip: source.zip
+packages/extension/game_login@1.0.11/nasl.extension.d.ts: nasl.extension.d.ts
+packages/extension/game_login@1.0.11/nasl.extension.json: nasl.extension.json
+packages/extension/game_login@1.0.11/zip.tgz: zip.tgz

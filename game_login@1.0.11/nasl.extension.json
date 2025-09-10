@@ -1,0 +1,193 @@
+{
+  "name": "game_login",
+  "title": "游学登录",
+  "description": "游学登录",
+  "specVersion": "1.0.0",
+  "type": "module",
+  "subType": "extension",
+  "version": "1.0.11",
+  "frontends": [
+    {
+      "concept": "FrontendLibrary",
+      "name": "pc",
+      "type": "pc",
+      "frameworkKind": "vue2",
+      "viewComponents": [
+        {
+          "concept": "ViewComponentDeclaration",
+          "group": "",
+          "name": "UserLoginPc",
+          "kebabName": "user-login-pc",
+          "title": "pc登录",
+          "description": "pc登录",
+          "icon": "",
+          "tsTypeParams": "",
+          "props": [
+            {
+              "concept": "PropDeclaration",
+              "group": "主要属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "InputSetter"
+              },
+              "name": "text",
+              "title": "内容",
+              "tsType": "nasl.core.String",
+              "defaultValue": {
+                "concept": "DefaultValue",
+                "expression": {
+                  "concept": "StringLiteral",
+                  "value": ""
+                },
+                "playground": []
+              },
+              "description": "显示文本"
+            }
+          ],
+          "readableProps": [],
+          "events": [
+            {
+              "concept": "EventDeclaration",
+              "name": "close",
+              "title": "点击关闭按钮",
+              "tsType": "(event: {\n  index: nasl.core.Integer;\n}) => void",
+              "description": "点击关闭按钮"
+            },
+            {
+              "concept": "EventDeclaration",
+              "name": "success",
+              "title": "urs登录成功后",
+              "tsType": "(event: {\n  phone: nasl.core.String;\n  email: nasl.core.String;\n  tokenBody: {\n    id: nasl.core.String;\n    name: nasl.core.String;\n    phone: nasl.core.String;\n  };\n  userInfo: {\n    accessToken: nasl.core.String;\n    refreshToken: nasl.core.String;\n    registered: nasl.core.Boolean;\n    firstLogin: nasl.core.Boolean;\n  };\n}) => void",
+              "description": "urs登录成功后"
+            }
+          ],
+          "methods": [],
+          "slots": [],
+          "children": [],
+          "blocks": [
+            {
+              "concept": "ViewBlockWithImage",
+              "title": "基本用法",
+              "description": "",
+              "code": "<template><user-login-pc></user-login-pc></template>",
+              "screenshot": "",
+              "drawing": ""
+            }
+          ],
+          "themeVariables": [],
+          "type": "pc",
+          "ideusage": {
+            "idetype": "element"
+          }
+        }
+      ],
+      "logics": []
+    },
+    {
+      "concept": "FrontendLibrary",
+      "name": "h5",
+      "type": "h5",
+      "frameworkKind": "vue2",
+      "viewComponents": [
+        {
+          "concept": "ViewComponentDeclaration",
+          "group": "",
+          "name": "UserLogiH5",
+          "kebabName": "user-logi-h5",
+          "title": "用户登录",
+          "description": "用户登录",
+          "icon": "",
+          "tsTypeParams": "",
+          "props": [
+            {
+              "concept": "PropDeclaration",
+              "group": "主要属性",
+              "tabKind": "property",
+              "setter": {
+                "concept": "InputSetter"
+              },
+              "name": "text",
+              "title": "内容",
+              "tsType": "nasl.core.String",
+              "defaultValue": {
+                "concept": "DefaultValue",
+                "expression": {
+                  "concept": "StringLiteral",
+                  "value": ""
+                },
+                "playground": []
+              },
+              "description": "显示文本"
+            }
+          ],
+          "readableProps": [],
+          "events": [],
+          "methods": [],
+          "slots": [],
+          "children": [],
+          "blocks": [
+            {
+              "concept": "ViewBlockWithImage",
+              "title": "基本用法",
+              "description": "",
+              "code": "<template><user-logi-h-5></user-logi-h-5></template>",
+              "screenshot": "",
+              "drawing": ""
+            }
+          ],
+          "themeVariables": [],
+          "type": "h5",
+          "ideusage": {
+            "idetype": "element"
+          }
+        }
+      ],
+      "logics": []
+    }
+  ],
+  "externalDependencyMap": {
+    "npm": [
+      {
+        "name": "vue",
+        "version": "^2.6.0"
+      }
+    ]
+  },
+  "summary": {
+    "name": "game_login",
+    "title": "游学登录",
+    "version": "1.0.11",
+    "description": "游学登录",
+    "frontends": [
+      {
+        "type": "pc",
+        "frameworkKind": "vue2",
+        "viewComponents": [
+          {
+            "name": "UserLoginPc",
+            "title": "pc登录"
+          }
+        ],
+        "logics": []
+      },
+      {
+        "type": "h5",
+        "frameworkKind": "vue2",
+        "viewComponents": [
+          {
+            "name": "UserLogiH5",
+            "title": "用户登录"
+          }
+        ],
+        "logics": []
+      }
+    ]
+  },
+  "compilerInfoMap": {
+    "js": {
+      "prefix": "extension"
+    },
+    "manifest": "{\"nasl\":[\"nasl.extension.json\",\"nasl.extension.d.ts\"],\"runtime\":[\"dist-theme/index.js\",\"dist-theme/index.css\"],\"theme\":[],\"style\":[],\"package\":[\"source.zip\",\"zip.tgz\"],\"i18n\":[],\"modules\":[],\"ide\":[],\"hashMap\":{\"nasl.extension.json\":\"6955bdd6248f2c23\",\"nasl.extension.d.ts\":\"1cabdeac2a1d39e5\",\"dist-theme/index.js\":\"cdb735f6827e8393\",\"dist-theme/index.css\":\"54c2b73ee65e03fc\"}}"
+  },
+  "ideVersion": "3.8"
+}

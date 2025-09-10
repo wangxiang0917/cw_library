@@ -1,0 +1,309 @@
+[
+  {
+    "id": "TJLB-31C_CS",
+    "x": 0,
+    "y": 0,
+    "cate": "wellSymbol",
+    "name": "其它",
+    "width": 100,
+    "height": 100,
+    "combine": true,
+    "layers": [{
+      "type": "circle",
+      "style": {
+        "fill": "RGB(255, 153, 0)"
+      },
+      "shape": {
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 100
+      }
+    }]
+  },
+  {
+    "id": "TJLB-30C",
+    "name": "油井",
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "layers": [
+      {
+        "type": "circle",
+        "style": {
+          "fill": "RGB(255, 0, 0)"
+        },
+        "shape": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 100
+        }
+      }
+    ]
+  },
+
+  {
+    "id": "TJLB-30C_5",
+    "name": "油井5",
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "layers": [
+      {
+        "type": "circle",
+        "style": {
+          "fill": "RGB(255, 0, 0)"
+        },
+        "shape": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 100
+        }
+      }
+    ]
+  },
+
+  {
+    "id": "TJLB-30S",
+    "name": "水井",
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "layers": [
+      {
+        "type": "image://1.svg",
+        "style": {
+          "fill": "RGB(0, 0, 0)"
+        },
+        "shape": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 100
+        }
+      }
+    ]
+  },
+  {
+    "id": "TJLB-30H1",
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "layers": [
+      {
+        "type": "circle",
+        "style": {
+          "fill": "RGB(0, 0, 0)"
+        },
+        "shape": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 100
+        }
+      },
+      {
+        "type": "circle",
+        "style": {
+          "fill": "RGB(255, 255, 255)"
+        },
+        "shape": {
+          "x": 10,
+          "y": 10,
+          "width": 80,
+          "height": 80
+        }
+      }
+    ]
+  },
+  {
+    "id": "TJLB-30H2",
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "layers": [
+      {
+        "type": "circle",
+        "style": {
+          "fill": "RGB(255, 0, 255)"
+        },
+        "shape": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 100
+        }
+      }
+    ]
+  },
+  {
+    "id": "TJLB-30H3",
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "layers": [
+      {
+        "type": "circle",
+        "style": {
+          "fill": "RGB(0, 255, 0)"
+        },
+        "shape": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 100
+        }
+      }
+    ]
+  },
+  {
+    "id": "TJLB-30H4",
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "layers": [
+      {
+        "type": "circle",
+        "style": {
+          "fill": "RGB(0, 0, 0)"
+        },
+        "shape": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 100
+        }
+      }
+    ]
+  },
+  {
+    "id": "TJLB-30H5",
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "layers": [
+      {
+        "type": "circle",
+        "style": {
+          "stroke": "RGB(255, 0, 255)",
+          "lineWidth": 10
+        },
+        "shape": {
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 90
+        }
+      },
+      {
+        "type": "circle",
+        "style": {
+          "stroke": "RGB(255, 0, 255)",
+          "lineWidth": 10
+        },
+        "shape": {
+          "x": 20,
+          "y": 20,
+          "width": 60,
+          "height": 60
+        }
+      }
+    ]
+  },
+  {
+    "id": "TJLB-30H6",
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "layers": [
+      {
+        "type": "circle",
+        "style": {
+          "fill": "RGB(0, 0, 255)"
+        },
+        "shape": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 100
+        }
+      }
+    ]
+  },
+  {
+    "id": "TJLB-30H7",
+    "x": 0,
+    "y": 0,
+    "width": 100,
+    "height": 100,
+    "layers": [
+      {
+        "type": "circle",
+        "style": {
+          "fill": "RGB(255, 128, 0)"
+        },
+        "shape": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 100
+        }
+      }
+    ]
+  },
+  {
+    "id": "TJLB-31C",
+    "x": 0,
+    "y": 0,
+    "name": "气井",
+    "width": 100,
+    "height": 100,
+    "layers": [
+      {
+        "type": "circle",
+        "style": {
+          "fill": "RGB(255, 153, 0)"
+        },
+        "shape": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 100
+        }
+      }
+    ]
+  },
+  {
+    "id": "TJLB-40C",
+    "x": 0,
+    "y": 0,
+    "name": "水井",
+    "width": 100,
+    "height": 100,
+    "layers": [
+      {
+        "type": "circle",
+        "style": {
+          "fill": "RGB(0, 0, 255)"
+        },
+        "shape": {
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 100
+        }
+      }
+    ]
+  }
+]
